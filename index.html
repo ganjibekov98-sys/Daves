@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <title>Мой сайт</title>
+        <style>
+            html, body {
+                height: 100%;
+            }
+            .div {
+                width: 100%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background-color: pink;
+            }
+            .div2 {
+                padding: 10px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .text {
+                color: black;
+                opacity: 0.7;
+                font-size: 20px;
+            }
+            .input {
+                width: 150px;
+                padding: 10px;
+                border-color: greenyellow;
+            }
+            .div3 {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+            }
+            .btn {
+                padding: 10px;
+                background-color: red;
+                color: white;
+                font-size: 16px;
+                margin: 10px;
+                border-radius: 5px;
+                border-color: red;
+            }
+            .btn:hover {
+                cursor: pointer;
+            }
+            .div4 {
+                
+                display: grid;
+                grid-template-columns: 300px 300px;
+                grid-template-rows: 330px 330px;
+
+            }
+            .divgame1 {
+                border-right: 2px solid gray;
+                border-bottom: 2px solid gray;
+                padding: 20px;
+                    
+            }
+            .divgame2 {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-bottom: 2px solid gray;
+                padding: 20px;
+                    
+            }
+            .divgame3 {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-right: 2px solid gray;
+                padding: 20px;
+                    
+            }
+            .divgame4 {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 20px;
+                    
+            }
+            
+            .calculator {
+                                
+                background-color: black;
+                border-radius: 5px;
+                padding: 10px;
+                border: 10px solid aquamarine;
+                
+                
+            }
+            .opdiv {
+                display: grid;
+                grid-template-columns: 50px 50px;
+                grid-template-rows: 1100px 0px;
+                background-color: green;
+                                
+            }
+            .opbtn {
+                background-color: green;
+                color: white;
+                font-size: 23px;
+                border-radius: 5px;
+                width: 50px;
+                height: 50px;
+            }
+            .clear {
+                background-color: red;
+                color: white;
+                font-size: 23px;
+                border-radius: 5px;
+                width: 50px;
+                height: 50px;
+            }
+            .inp2 {
+                width: 190px;
+                padding: 5px;
+                background-color: #bbb;
+                color: red;
+            }
+            .opbtn:hover {
+                cursor: pointer;
+            }
+            
+            .calcdiv {
+                display: grid;
+                grid-template-columns: 50px 50px 50px 50px;
+                grid-template-rows: 50px 50px 50px;
+                background-color: black;
+                padding: 10px;
+
+            }
+            .btn2 {
+                background-color: white;
+                color: black;
+                font-size: 18px;
+                border-radius: 5px;
+                
+                border-color: black;
+
+            }
+            .timerdiv {
+                padding: 40px;
+                background-color: violet;
+                color: white;
+                font-size: 26px;
+                border-radius: 5px;
+
+            }
+            .time {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .btn3 {
+                width: 70px;
+                padding: 10px;
+                background-color: gold;
+                font-size: 20px;
+                color: white;
+                border-radius: 8px;
+                border: 2px solid gold;
+                margin: 10px;
+            }
+            .div7 {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+            }
+            .ball {
+                width: 45px;
+                height: 45px;
+                border-radius: 50%;
+                background-color: red;
+                animation: move 5s infinite;
+                
+            }
+            .ball2 {
+                width: 45px;
+                height: 45px;
+                border-radius: 50%;
+                background-color: blue;
+                animation: go 5s infinite;
+                position: absolute;
+                top: 420px;
+                left: 470px;
+            }
+            .ball3 {
+                width: 45px;
+                height: 45px;
+                border-radius: 50%;
+                background-color: purple;
+                opacity: 1;
+                animation: downup 5s infinite;
+                position: absolute;
+                top: 510px;
+                left: 655px;
+            }
+            @keyframes move {
+                25% {
+                    transform: translateY(100px);
+                                        
+                }
+                50% {
+                    transform: translateY(-100px);
+                }
+                75% {
+                    transform: translateY(100px);
+                }
+                100% {
+                    transform: translateY(0px);
+                }
+            }
+            @keyframes go {
+                25% {
+                    transform: translateY(220px);
+                }
+                50% {
+                    transform: translateX(170px);
+                }
+            }
+            @keyframes downup {
+                25% {
+                    transform: translateY(100px);
+                }
+                50% {
+                    transform: translateY(0px);
+                }
+                75% {
+                    transform: translateY(-100px);
+
+                }
+                100% {
+                    transform: translateY(0px);
+                }
+            }
+            .biography {
+                width: 290px;
+                height: 290px;
+                padding: 10px;
+                border-radius: 5px;
+                max-width: 290px;
+            }
+            .thetext {
+                color: red;
+                position: absolute;
+                left: 600px;
+                top: 600px;
+                font-size: 50px;
+            }
+            .broname {
+                font-size: 36px;
+                color: blueviolet;
+                transition: 0.5s ease;
+                animation: bright 1.5s infinite;
+            }
+            @keyframes bright {
+                50% {
+                    opacity: 0
+                }; 
+                100% {
+                    opacity: 1;
+                }               
+            }
+            .broname2 {
+                font-size: 36px;
+                color: salmon;
+                transition: 0.5s ease;
+                animation: bright2 1.5s infinite;
+                position: absolute;
+                left: 250px;
+                top: 600px;
+            }
+            @keyframes bright2 {
+                50% {
+                    opacity: 0
+                }; 
+                100% {
+                    opacity: 1;
+                }               
+            }       
+        </style>
+        <body>
+            <div class="div" id="div">
+                                
+            </div> 
+            <script>
+                
+                    
+                                        
+                    const thediv = document.getElementById("div")
+                    thediv.innerHTML = 
+                    `<div class='div4'>
+                        <p class="broname2">Сайт David-а</p>
+                        <div class="divgame1">
+                            <div class="calculator">
+                                <input class="inp2" id="input2" placeholder="0"></input>
+                                <div class="calcdiv">
+                                
+                                    <button class="btn2" onclick="addNumber(9)">9</button>
+                                    <button class="btn2" onclick="addNumber(8)">8</button>
+                                    <button class="btn2" onclick="addNumber(7)">7</button>
+                                    <button class="btn2" onclick="addNumber(6)">6</button>
+                                    <button class="btn2" onclick="addNumber(5)">5</button>
+                                    <button class="btn2" onclick="addNumber(4)">4</button>
+                                    <button class="btn2" onclick="addNumber(3)">3</button>
+                                    <button class="btn2" onclick="addNumber(2)">2</button>
+                                    <button class="btn2" onclick="addNumber(1)">1</button>
+                                    <button class="btn2" onclick="addNumber(0)">0</button>
+                                    <button class="opbtn" onclick="addNumber('+')">+</button>
+                                    <button class="opbtn" onclick="addNumber('-')">-</button>
+                                    <button class="opbtn" onclick="addNumber('*')">*</button>
+                                    <button class="opbtn" onclick="addNumber('/')">/</<button>
+                                    <button class="clear" id="eq" onclick="theFunc()">=</button>
+                                    <button class="clear" id="clear" onclick="Clear()">X</button>                                        
+                                </div>
+                            </div>
+                        </div>
+                        <div class="divgame2">
+                            
+                            <div class="time">
+                                <div class="timerdiv" id="timerdiv">00:00</div>
+                                <div class="div7">
+                                    <button class="btn3" onclick="Start()" id="third">Старт</button>
+                                    <button class="btn3" onclick="Stop()">Сброс</button>
+                                    
+                                </div>                             
+                            </div>
+                        </div>
+                        <div class="divgame3">
+                            <div class="ball" id="ball"></div>
+                        </div>
+                        <div class="divgame4">
+                            <p class="broname" id="bro">Сайт David-а</p>                                                    
+                        </div>                        
+                    </div>
+                    <div class="ball2"></div>
+                    <div class="ball3"><div>
+                    `
+                                     
+                    thediv.style.backgroundColor = 'greenyellow'
+                
+                
+                
+                let count = 0
+                function addNumber(num) {
+                    count += 1
+                    const input = document.getElementById("input2")
+                    
+                    if (input.value == "0") {
+                        input.value = num
+                    }
+                    else {
+                        input.value += num
+                    }
+                    if (count >= 5) {
+                        const t = document.getElementById("input2")
+                        t.value = t.value
+                    }
+                }
+                function theFunc() {
+                    const the = document.getElementById("input2")
+                    the.value = eval(the.value)
+                }
+                function Clear() {
+                    const thee = document.getElementById("input2")
+                    thee.value = thee.value.slice(0, -1)
+                }
+                let maintimertimer
+                const timer = document.getElementById("timerdiv")
+                let countdown = 20
+                function Start() {
+                    
+                         
+                    maintimertimer = setInterval(() => {
+                        
+                        countdown--
+                        document.getElementById("timerdiv").innerText = "00:" + String(countdown).padStart(2, "0")
+
+                        if (countdown == 0) {
+                            const timerrr = document.getElementById("timerdiv")
+                            clearInterval(maintimertimer)
+                            countdown = 20
+                            timerrr.innerText = "00:00"
+                        }
+                    }, 1000)
+                    
+                } 
+                function Stop() {
+                    clearInterval(maintimertimer) 
+                    countdown = 20
+                    const tim = document.getElementById("timerdiv")
+                    tim.innerText = "00:00"
+                } 
+                document.getElementById("")             
+                               
+                             
+            </script>                     
+        </body>
+    </head>
+</html>
